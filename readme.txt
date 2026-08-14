@@ -1,0 +1,1 @@
+这个项目需要下载asio-standalone 版本，并将asio.hpp和对应的asio头文件目录放到这个文件夹下，再用 cmake 构建。
